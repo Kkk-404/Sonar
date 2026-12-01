@@ -1,0 +1,445 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10130f">
+  <meta name="description" content="Найди музыку по названию или целевому звуковому профилю. Сравнивай звучание аудиофайлов локально.">
+  <title>Сонар — поиск похожих треков</title>
+  <link rel="stylesheet" href="styles.css?v=vibe-result-filters-v4">
+</head>
+<body>
+  <div class="ambient ambient-a" aria-hidden="true"></div>
+  <div class="ambient ambient-b" aria-hidden="true"></div>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="Сонар — на главную">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none"><path d="M16 3.5a12.5 12.5 0 1 0 12.5 12.5"/><path d="M16 8.5a7.5 7.5 0 1 0 7.5 7.5"/><path d="M16 13a3 3 0 1 0 3 3"/><circle cx="26.5" cy="5.5" r="2.5"/></svg>
+        </span>
+        <span class="brand-word">сонар<span>.</span></span>
+      </a>
+      <div class="header-actions">
+        <div class="privacy-pill"><span class="privacy-dot"></span> ФАЙЛЫ НЕ ПОКИДАЮТ ЭТО УСТРОЙСТВО</div>
+        <details class="vinyl-settings" id="vinylSettings">
+          <summary aria-label="Настройки пластинки" title="Настройки пластинки">⚙ <span>Настройки</span></summary>
+          <div class="vinyl-settings-panel">
+            <div class="vinyl-tabs" role="tablist" aria-label="Разделы настроек пластинки">
+              <button type="button" role="tab" id="vinylTabRecords" aria-controls="vinylPanelRecords" aria-selected="true" tabindex="0">Пластинки</button>
+              <button type="button" role="tab" id="vinylTabMotion" aria-controls="vinylPanelMotion" aria-selected="false" tabindex="-1">Вращение</button>
+              <button type="button" role="tab" id="vinylTabEffects" aria-controls="vinylPanelEffects" aria-selected="false" tabindex="-1">Эффекты</button>
+              <button type="button" role="tab" id="vinylTabBrand" aria-controls="vinylPanelBrand" aria-selected="false" tabindex="-1">Надпись</button>
+            </div>
+            <section id="vinylPanelRecords" role="tabpanel" aria-labelledby="vinylTabRecords">
+            <h2>Стиль пластинки</h2>
+            <div class="vinyl-action-row vinyl-library-actions"><button type="button" id="vinylFavorite" aria-pressed="false">☆ В избранное</button><button type="button" id="vinylFilter" aria-pressed="false">Только избранные</button><button type="button" id="vinylRandom">⤨ Случайная</button></div>
+            <label class="vinyl-check"><input type="checkbox" id="vinylRandomOnOpen"> Случайная при открытии сайта</label>
+            <p>Пластинки с твоих изображений. Выбери любую или загрузи свою.</p>
+            <div class="vinyl-options" role="group" aria-label="Стиль пластинки">
+              <button type="button" data-vinyl-style="photo-01" aria-pressed="true"><span class="vinyl-swatch swatch-photo"></span><span>Волна<small>Голубая волна на чёрном виниле</small></span></button>
+              <button type="button" data-vinyl-style="photo-02" aria-pressed="false"><span class="vinyl-swatch swatch-photo"></span><span>Сердце<small>Красное сердце на чёрном диске</small></span></button>
+              <button type="button" data-vinyl-style="photo-03" aria-pressed="false"><span class="vinyl-swatch swatch-photo"></span><span>Звёзды<small>Белые звёзды и красная этикетка</small></span></button>
+              <button type="button" data-vinyl-style="photo-04" aria-pressed="false"><span class="vinyl-swatch swatch-photo"></span><span>Прикосновение<small>Руки на тёмно-синем виниле</small></span></button>
+              <button type="button" data-vinyl-style="photo-05" aria-pressed="false"><span class="vinyl-swatch swatch-photo"></span><span>Музыкальный коллаж<small>Ноты, газетные фрагменты и красные губы</small></span></button>
+              <button type="button" data-vinyl-style="photo-06" aria-pressed="false"><span class="vinyl-swatch swatch-photo"></span><span>Рок-коллаж<small>Звезда, гитара и наклейки</small></span></button>
+              <button type="button" data-vinyl-style="photo-07" aria-pressed="false"><span class="vinyl-swatch swatch-photo"></span><span>Белые звёзды<small>Чёрный диск со звёздами</small></span></button>
+              <button type="button" data-vinyl-style="photo-08" aria-pressed="false"><span class="vinyl-swatch swatch-photo"></span><span>Розовая этикетка<small>Чёрный винил с розовым центром</small></span></button>
+              <button type="button" data-vinyl-style="photo-09" aria-pressed="false"><span class="vinyl-swatch swatch-photo"></span><span>Белая этикетка<small>Чёрный винил с белым центром</small></span></button>
+              <button type="button" data-vinyl-style="photo-10" aria-pressed="false"><span class="vinyl-swatch swatch-photo"></span><span>Красная этикетка<small>Чёрный винил с красным центром</small></span></button>
+              <button type="button" data-vinyl-style="photo-11" aria-pressed="false"><span class="vinyl-swatch swatch-photo"></span><span>The Smiths<small>Синяя этикетка на чёрном виниле</small></span></button>
+              <button type="button" data-vinyl-style="photo-12" aria-pressed="false"><span class="vinyl-swatch swatch-photo"></span><span>Кремовая этикетка<small>Глянцевый диск со светлой этикеткой</small></span></button>
+              <button type="button" data-vinyl-style="photo-13" aria-pressed="false"><span class="vinyl-swatch swatch-photo"></span><span>Голубая этикетка<small>Тёмный диск с голубой этикеткой</small></span></button>
+              <button type="button" data-vinyl-style="photo-14" aria-pressed="false"><span class="vinyl-swatch swatch-photo"></span><span>Arctic Monkeys<small>Чёрный диск с белой этикеткой</small></span></button>
+              <button type="button" data-vinyl-style="photo-15" aria-pressed="false"><span class="vinyl-swatch swatch-photo"></span><span>Красный центр<small>Красная этикетка на чёрном диске</small></span></button>
+              <button type="button" data-vinyl-style="photo-16" aria-pressed="false"><span class="vinyl-swatch swatch-photo"></span><span>Светлый центр<small>Глянцевый винил с кремовым центром</small></span></button>
+              <button type="button" data-vinyl-style="photo-17" aria-pressed="false"><span class="vinyl-swatch swatch-photo"></span><span>Звуковая волна<small>Белая волна на чёрном диске</small></span></button>
+              <button type="button" data-vinyl-style="photo-18" aria-pressed="false"><span class="vinyl-swatch swatch-photo"></span><span>Винтажная этикетка<small>Классический диск со светлой этикеткой</small></span></button>
+              <button type="button" data-vinyl-style="photo-19" aria-pressed="false"><span class="vinyl-swatch swatch-photo"></span><span>The Smiths — синий<small>Чёрный диск с синей этикеткой</small></span></button>
+              <button type="button" data-vinyl-style="photo-20" aria-pressed="false"><span class="vinyl-swatch swatch-photo"></span><span>Ярко-синяя этикетка<small>Глянцевый винил с синим центром</small></span></button>
+              <button type="button" data-vinyl-style="photo-21" aria-pressed="false"><span class="vinyl-swatch swatch-photo"></span><span>Винтажный диск<small>Чёрный винил с печатной этикеткой</small></span></button>
+              <button type="button" data-vinyl-style="custom" aria-pressed="false" hidden><span class="vinyl-swatch swatch-custom"></span><span>Своя<small>Твоя картинка</small></span></button>
+            </div>
+            <label class="vinyl-upload" for="vinylImage">↑ Загрузить изображение</label>
+            <input id="vinylImage" type="file" accept="image/png,image/jpeg,image/webp,image/gif" class="vinyl-file-input">
+            <div id="vinylCrop" class="vinyl-crop" hidden>
+              <p>Перетащи изображение или используй ползунки.</p>
+              <canvas id="vinylCropPreview" width="256" height="256" aria-label="Предпросмотр обрезанной пластинки"></canvas>
+              <label for="vinylCropZoom">Масштаб</label><input id="vinylCropZoom" type="range" min="1" max="3" step="0.01" value="1">
+              <label for="vinylCropX">По горизонтали</label><input id="vinylCropX" type="range" min="0" max="100" value="50">
+              <label for="vinylCropY">По вертикали</label><input id="vinylCropY" type="range" min="0" max="100" value="50">
+              <div class="vinyl-action-row"><button type="button" id="vinylCropApply">Применить</button><button type="button" id="vinylCropCancel">Отмена</button></div>
+            </div>
+            <p class="vinyl-hint">PNG, JPEG, WebP или GIF до 5 МБ. Изображение хранится только в этом браузере.</p>
+            </section>
+            <section id="vinylPanelMotion" role="tabpanel" aria-labelledby="vinylTabMotion" hidden>
+            <div class="vinyl-speed-control">
+              <div class="vinyl-speed-heading"><label for="vinylSpeed">Скорость вращения</label><output id="vinylSpeedValue" for="vinylSpeed">15 об/мин</output></div>
+              <input id="vinylSpeed" type="range" min="0" max="78" step="0.1" value="15" aria-describedby="vinylSpeedHint">
+              <div class="vinyl-speed-scale"><span>Стоп</span><span>78 об/мин</span></div>
+              <p id="vinylSpeedHint">Перетащи ползунок: 0 — остановить пластинку.</p>
+              <div class="vinyl-action-row"><button type="button" id="vinylPause" aria-pressed="false">⏸ Пауза</button><button type="button" id="vinylDirection" aria-pressed="false">↻ По часовой</button></div>
+
+            </div>
+            </section>
+            <section id="vinylPanelEffects" role="tabpanel" aria-labelledby="vinylTabEffects" hidden>
+              <h2>Эффекты вращения</h2>
+              <label class="vinyl-control-label" for="vinylEffect">Эффект вращения</label>
+              <select id="vinylEffect"><option value="sheen">Мягкий блик</option><option value="glow">Сияние</option><option value="hologram">Голография</option><option value="stardust">Звёздная пыль</option><option value="gold">Золотой свет</option><option value="beam">Световой луч</option><option value="off">Без эффекта</option></select>
+              <p class="vinyl-hint">Эффекты отключаются, если в системе включено уменьшение движения.</p>
+            </section>
+            <section id="vinylPanelBrand" role="tabpanel" aria-labelledby="vinylTabBrand" hidden>
+              <h2>Надпись на пластинке</h2>
+            <div class="vinyl-brand-settings">
+              <label class="vinyl-check"><input type="checkbox" id="vinylBrandVisible" checked> Показывать надпись «сонар.»</label>
+              <label class="vinyl-control-label" for="vinylBrandSize">Размер надписи <output id="vinylBrandSizeValue" for="vinylBrandSize">13 px</output></label>
+              <input id="vinylBrandSize" type="range" min="9" max="22" value="13">
+              <label class="vinyl-control-label" for="vinylBrandPosition">Положение надписи</label>
+              <select id="vinylBrandPosition"><option value="bottom">Снизу</option><option value="top">Сверху</option><option value="center">По центру</option></select>
+            </div>
+            </section>
+            <div class="vinyl-reset-area">
+              <button type="button" id="vinylReset">Сбросить настройки</button>
+              <div id="vinylResetConfirm" hidden>
+                <p>Сбросить настройки пластинки, избранное и удалить загруженную картинку? Это нельзя отменить.</p>
+                <div class="vinyl-action-row"><button type="button" id="vinylResetApply">Да, сбросить</button><button type="button" id="vinylResetCancel">Отмена</button></div>
+              </div>
+            </div>
+            <p class="vinyl-status" id="vinylStatus" role="status" aria-live="polite"></p>
+          </div>
+        </details>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> МУЗЫКА ПО СЛОВАМ И ЗВУКУ</p>
+          <h1>Поймай тот же<br><em>вайб.</em></h1>
+          <p class="hero-description">Введи название трека — исполнитель необязателен. Сонар покажет подходящие версии и найдёт похожую музыку. Если у тебя есть аудиофайл, можно отдельно сравнить звучание и ритм.</p>
+          <div class="hero-note"><span class="note-icon">✳</span><span>Начни с названия. Остальное Сонар найдёт онлайн.</span></div>
+        </div>
+        <div class="hero-art">
+          <div class="art-disc" data-style="photo-01" aria-hidden="true">
+            <div class="disc-inner">
+              <span class="disc-label-overline">SONAR RECORDS</span>
+              <strong class="disc-label">SONAR</strong>
+              <span class="disc-label-meta">STEREO · SIDE A</span>
+              <span class="record-center-hole"></span>
+            </div>
+            <span class="vinyl-brand">сонар<span>.</span></span>
+          </div>
+          <button type="button" class="vinyl-quick-pause" id="vinylQuickPause" aria-label="Остановить вращение пластинки" aria-pressed="false">⏸</button>
+        </div>
+      </section>
+
+      <nav class="mode-tabs" aria-label="Способ поиска">
+        <button class="mode-tab active" id="modeOnlineButton" type="button" aria-pressed="true">
+          <span class="mode-index">01</span><span class="mode-copy"><strong>По названию трека</strong><small>Исполнитель необязателен</small></span><span class="mode-arrow" aria-hidden="true">↗</span>
+        </button>
+        <button class="mode-tab" id="modeAudioButton" type="button" aria-pressed="false">
+          <span class="mode-index">02</span><span class="mode-copy"><strong>По аудиофайлу</strong><small>Сравнение звучания</small></span><span class="mode-arrow" aria-hidden="true">↗</span>
+        </button>
+      </nav>
+
+      <section class="online-workbench" id="onlineWorkbench" aria-label="Онлайн-поиск музыки">
+        <div class="online-heading-row">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line"></span> ОНЛАЙН-ПОИСК</p>
+            <h2>Какую музыку ищем?</h2>
+            <p class="online-subtitle">Ищи по названию или звуковому профилю; сохраняй избранное и экспортируй подборки.</p>
+          </div>
+          <div class="provider-actions" id="providerActions">
+            <span class="provider-stack-label">ОТКРЫТЬ ИСКОМЫЙ ТРЕК НА</span>
+            <nav class="provider-stack" id="providerStack" aria-label="Открыть трек на музыкальной площадке">
+              <a class="provider-chip" data-listen-platform="apple" href="https://music.apple.com/search?term=" target="_top" rel="noreferrer">Apple Music <span aria-hidden="true">↗</span></a>
+              <a class="provider-chip" data-listen-platform="spotify" href="https://open.spotify.com/search/" target="_top" rel="noreferrer">Spotify <span aria-hidden="true">↗</span></a>
+              <a class="provider-chip" data-listen-platform="youtube" href="https://music.youtube.com/search?q=" target="_top" rel="noreferrer">YouTube Music <span aria-hidden="true">↗</span></a>
+              <a class="provider-chip" data-listen-platform="yandex" href="https://music.yandex.ru/search?text=" target="_top" rel="noreferrer">Яндекс Музыка <span aria-hidden="true">↗</span></a>
+              <a class="provider-chip" data-listen-platform="deezer" href="https://www.deezer.com/search/" target="_top" rel="noreferrer">Deezer <span aria-hidden="true">↗</span></a>
+              <a class="provider-chip" data-listen-platform="soundcloud" href="https://soundcloud.com/search/sounds?q=" target="_top" rel="noreferrer">SoundCloud <span aria-hidden="true">↗</span></a>
+              <a class="provider-chip" data-listen-platform="musicbrainz" href="https://musicbrainz.org/search?type=recording" target="_top" rel="noreferrer">MusicBrainz <span aria-hidden="true">↗</span></a>
+            </nav>
+            <small class="provider-stack-hint" id="providerStackHint">Сервис откроется вне Live Preview; для возврата нажми «Назад».</small>
+          </div>
+        </div>
+
+        <div class="online-query-switch" role="group" aria-label="Способ онлайн-поиска">
+          <button class="online-query-mode is-active" id="onlineQueryTrackButton" type="button" aria-pressed="true" aria-controls="onlineSearchForm"><span aria-hidden="true">⌕</span> По названию</button>
+          <button class="online-query-mode" id="onlineQueryVibeButton" type="button" aria-pressed="false" aria-controls="onlineVibeForm"><span aria-hidden="true">◉</span> По звучанию — без названия</button>
+        </div>
+
+        <form class="online-form" id="onlineSearchForm" action="/" method="get">
+          <div class="online-fields">
+            <div class="online-field">
+              <label class="online-field-label" for="onlineTrack"><span>НАЗВАНИЕ ТРЕКА</span><small class="online-field-badge is-required">ОБЯЗАТЕЛЬНО</small></label>
+              <div class="online-input-frame">
+                <span class="online-input-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx="10.8" cy="10.8" r="6.2"/><path d="m15.3 15.3 4.2 4.2"/></svg></span>
+                <input id="onlineTrack" name="track" type="search" required maxlength="180" autocomplete="off" enterkeyhint="search" aria-describedby="onlineTrackHint" placeholder="Например, Выхода нет">
+                <button class="online-input-clear" type="button" data-search-clear="onlineTrack" aria-label="Очистить название трека" title="Очистить поле" hidden>×</button>
+              </div>
+              <small class="online-field-hint" id="onlineTrackHint">Введи название; если не знаешь исполнителя, оставь второе поле пустым.</small>
+            </div>
+            <div class="online-field">
+              <label class="online-field-label" for="onlineArtist"><span>ИСПОЛНИТЕЛЬ</span><small class="online-field-badge">НЕОБЯЗАТЕЛЬНО</small></label>
+              <div class="online-input-frame is-artist">
+                <span class="online-input-icon" aria-hidden="true">♫</span>
+                <input id="onlineArtist" name="artist" type="search" maxlength="180" autocomplete="off" enterkeyhint="search" aria-describedby="onlineArtistHint" placeholder="Например, Сплин">
+                <button class="online-input-clear" type="button" data-search-clear="onlineArtist" aria-label="Очистить исполнителя" title="Очистить поле" hidden>×</button>
+              </div>
+              <small class="online-field-hint" id="onlineArtistHint">Помогает точнее найти нужную запись и её версию.</small>
+            </div>
+          </div>
+          <div class="online-form-bottom">
+            <p><span class="online-info-icon">ⓘ</span> Сначала выбери точную запись — рекомендации будут рассчитаны по ней.</p>
+            <div class="online-submit-group">
+              <button class="primary-button" id="onlineSearchButton" type="submit" aria-keyshortcuts="Enter"><span class="button-label">Найти запись</span><span class="button-arrow" aria-hidden="true">↗</span></button>
+              <small class="online-submit-hint"><kbd>↵</kbd> можно нажать Enter</small>
+            </div>
+          </div>
+        </form>
+
+        <form class="online-vibe-form" id="onlineVibeForm" hidden aria-labelledby="onlineVibeHeading" aria-describedby="onlineVibeNote">
+          <div class="online-vibe-heading">
+            <div>
+              <p class="online-vibe-eyebrow">ПОИСК БЕЗ ЭТАЛОННОГО ТРЕКА</p>
+              <h3 id="onlineVibeHeading">Какое звучание хочется найти?</h3>
+              <p>Поставь ползунки в нужные стороны и нажми «Искать по звучанию».</p>
+            </div>
+            <span class="online-vibe-badge">ПРОФИЛЬ 0–100</span>
+          </div>
+          <div class="online-vibe-grid">
+            <label class="online-vibe-control" for="onlineVibeEnergy">
+              <span class="online-vibe-control-heading"><span class="weight-label"><span class="weight-marker marker-vibe"></span>Энергия</span><output id="onlineVibeEnergyValue" for="onlineVibeEnergy">50%</output></span>
+              <input id="onlineVibeEnergy" class="is-energy" type="range" min="0" max="100" value="50" aria-label="Энергия: спокойная или энергичная">
+              <span class="online-vibe-scale"><small>Спокойная</small><small>Энергичная</small></span>
+            </label>
+            <label class="online-vibe-control" for="onlineVibeRhythm">
+              <span class="online-vibe-control-heading"><span class="weight-label"><span class="weight-marker marker-rhythm"></span>Ритм</span><output id="onlineVibeRhythmValue" for="onlineVibeRhythm">50%</output></span>
+              <input id="onlineVibeRhythm" class="is-rhythm" type="range" min="0" max="100" value="50" aria-label="Ритм: медленный или быстрый">
+              <span class="online-vibe-scale"><small>Медленный</small><small>Быстрый</small></span>
+            </label>
+            <label class="online-vibe-control" for="onlineVibeTimbre">
+              <span class="online-vibe-control-heading"><span class="weight-label"><span class="weight-marker marker-timbre"></span>Тембр</span><output id="onlineVibeTimbreValue" for="onlineVibeTimbre">50%</output></span>
+              <input id="onlineVibeTimbre" class="is-timbre" type="range" min="0" max="100" value="50" aria-label="Тембр: акустический или электронный">
+              <span class="online-vibe-scale"><small>Акустический</small><small>Электронный</small></span>
+            </label>
+            <label class="online-vibe-control" for="onlineVibeHarmony">
+              <span class="online-vibe-control-heading"><span class="weight-label"><span class="weight-marker marker-harmony"></span>Гармония</span><output id="onlineVibeHarmonyValue" for="onlineVibeHarmony">50%</output></span>
+              <input id="onlineVibeHarmony" class="is-harmony" type="range" min="0" max="100" value="50" aria-label="Гармония: простая или сложная">
+              <span class="online-vibe-scale"><small>Простая</small><small>Сложная</small></span>
+            </label>
+          </div>
+          <div class="vibe-language-field">
+            <label for="onlineVibeLanguage">Язык текста песни</label>
+            <select id="onlineVibeLanguage" name="language" aria-describedby="vibeLanguageHint">
+              <option value="">Любой язык</option><option value="rus">Русский</option><option value="eng">Английский</option><option value="ukr">Украинский</option><option value="spa">Испанский</option><option value="fra">Французский</option><option value="deu">Немецкий</option><option value="ita">Итальянский</option><option value="por">Португальский</option><option value="jpn">Японский</option><option value="kor">Корейский</option>
+            </select>
+            <small id="vibeLanguageHint">Проверяем до 8 треков из чартов, а при отсутствии совпадений — до 8 из открытого плейлиста по языку и жанру. Язык проверяется по MusicBrainz; список может быть неполным.</small>
+          </div>
+          <div class="online-vibe-bottom">
+            <p class="online-vibe-note" id="onlineVibeNote"><span aria-hidden="true">ⓘ</span> Подбор приблизительный: он использует жанровые чарты Deezer, а не анализ звучания каждого трека.</p>
+            <button class="primary-button online-vibe-search-button" id="onlineVibeSearchButton" type="submit"><span class="button-label">Искать по звучанию</span><span class="button-arrow" aria-hidden="true">↗</span></button>
+          </div>
+        </form>
+
+        <div class="catalog-check-row">
+          <button class="quiet-button catalog-check-button" id="checkApiButton" type="button"><span aria-hidden="true">◎</span> Проверить подключения</button>
+          <p id="apiStatusSummary" role="status">Проверка доступности каталогов и локальных API-ключей. Секреты не показываются в браузере.</p>
+        </div>
+        <div class="api-status-panel" id="apiStatusPanel" hidden aria-live="polite"></div>
+
+        <details class="personal-library" id="personalLibrary">
+          <summary><span class="personal-library-title"><strong>Моя библиотека</strong><small>История и избранное сохраняются только в этом браузере</small></span><span class="personal-library-count" id="personalLibraryCount">0</span><span class="personal-library-chevron" aria-hidden="true">⌄</span></summary>
+          <div class="personal-library-grid">
+            <section class="personal-library-column" aria-labelledby="historyHeading">
+              <div class="personal-library-column-heading"><h3 id="historyHeading">Недавние поиски</h3><button class="quiet-button" id="clearHistoryButton" type="button">Очистить</button></div>
+              <div class="history-list" id="searchHistoryList"></div>
+            </section>
+            <section class="personal-library-column" aria-labelledby="favoritesHeading">
+              <div class="personal-library-column-heading"><h3 id="favoritesHeading">Избранные треки</h3><div class="favorite-tools"><button class="quiet-button" id="downloadFavoritesButton" type="button">Скачать CSV</button><button class="quiet-button" id="clearFavoritesButton" type="button">Очистить</button></div></div>
+              <div class="favorites-list" id="favoritesList"></div>
+            </section>
+          </div>
+        </details>
+
+        <div class="online-loading" id="onlineLoading" hidden aria-live="polite">
+          <span class="online-spinner" aria-hidden="true"></span><div class="online-loading-copy"><strong id="onlineLoadingTitle">Ищу композицию…</strong><p>Ищу записи в музыкальных каталогах.</p></div>
+          <div class="loading-spectrum" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        </div>
+        <div class="online-error" id="onlineError" role="alert" hidden></div>
+        <div class="vibe-error-actions" id="vibeErrorActions" hidden>
+          <button class="quiet-button language-retry" id="retryMusicBrainzError" type="button">↻ Повторить проверку MusicBrainz</button>
+          <button class="quiet-button" id="vibeErrorSaved" type="button">Открыть резервную подборку</button>
+          <button class="quiet-button" id="vibeErrorAnyLanguage" type="button">Искать на любом языке</button>
+        </div>
+
+        <section class="online-matches" id="onlineMatches" hidden aria-labelledby="onlineMatchesHeading">
+          <div class="online-results-heading">
+            <div><p class="eyebrow"><span class="eyebrow-line"></span> ВЫБЕРИ ЗАПИСЬ</p><h2 id="onlineMatchesHeading">Какую версию ищем?</h2></div>
+            <span class="online-result-count" id="onlineMatchCount"></span>
+          </div>
+          <p class="match-instructions" id="onlineMatchInstructions">Сверь обложку, исполнителя и альбом. Рекомендации будут рассчитаны от выбранной записи.</p>
+          <div class="match-toolbar">
+            <label class="match-control">Версии<select id="onlineVersionFilter" aria-label="Фильтр версий"><option value="all">Все версии</option><option value="main">Основные (без live/remix/cover/instrumental)</option><option value="live">Live / концерт</option><option value="remaster">Remaster</option><option value="remix">Remix</option><option value="cover">Cover / tribute</option><option value="instrumental">Instrumental / karaoke</option></select></label>
+            <label class="match-control">Сортировка<select id="onlineMatchSort" aria-label="Сортировка вариантов"><option value="relevance">Сначала релевантные</option><option value="year_new">Сначала новые</option><option value="year_old">Сначала старые</option><option value="sources">Больше источников</option><option value="title">Название А—Я</option></select></label>
+          </div>
+          <div class="online-matches-grid" id="onlineMatchesGrid" aria-live="polite"></div>
+        </section>
+
+        <section class="online-results" id="onlineResults" hidden aria-labelledby="onlineResultsHeading">
+          <div class="online-results-heading">
+            <div><p class="eyebrow"><span class="eyebrow-line"></span> НАЙДЕНО В СЕТИ</p><h2 id="onlineResultsHeading">Попробуй эти треки</h2></div>
+            <span class="online-result-count" id="onlineResultCount"></span>
+          </div>
+          <div class="seed-match" id="seedMatch"></div>
+          <div class="vibe-result-filters" id="vibeResultFilters" hidden aria-label="Фильтры результатов поиска">
+            <label>Жанр подборки<select id="vibeResultGenre"><option value="">Все жанры</option></select></label>
+            <label>Год выпуска<select id="vibeResultYear"><option value="">Все годы</option></select></label>
+            <label class="vibe-listened-filter"><input type="checkbox" id="vibeHideListened"> Скрыть отмеченные прослушанными</label>
+            <button type="button" class="quiet-button" id="vibeResetFilters">Сбросить фильтры</button>
+            <small>Год и жанр показываются только если есть данные; отметка о прослушивании ставится вручную.</small>
+          </div>
+          <button class="quiet-button language-retry" id="retryMusicBrainzResult" type="button" hidden>↻ Повторить проверку MusicBrainz</button>
+          <div class="recommendation-actions" id="recommendationActions" hidden>
+            <div><strong>Сохранить подборку</strong><span id="exportFeedback" role="status"></span></div>
+            <label class="listen-platform-choice" for="listenPlatform"><span>СЛУШАТЬ В</span><select id="listenPlatform" aria-label="Площадка для прослушивания"><option value="apple">Apple Music</option><option value="spotify">Spotify</option><option value="youtube">YouTube Music</option><option value="yandex">Яндекс Музыка</option><option value="deezer">Deezer</option><option value="soundcloud">SoundCloud</option></select><small>Площадка откроется вне предпросмотра; назад вернёшься кнопкой браузера.</small></label>
+            <div class="recommendation-action-buttons"><button class="quiet-button" id="copyRecommendationsButton" type="button">Скопировать ссылки</button><button class="quiet-button" id="downloadRecommendationsButton" type="button">Скачать CSV</button></div>
+          </div>
+          <div class="results-view-toolbar" id="resultsViewToolbar" hidden>
+            <div class="results-view-copy"><strong>Как смотреть подборку</strong><span>Переключайся между карточками и картой связей</span></div>
+            <div class="results-view-switch" role="group" aria-label="Вид рекомендаций">
+              <button class="results-view-button is-active" id="resultsViewCards" type="button" aria-pressed="true" aria-controls="onlineResultsGrid"><span aria-hidden="true">▦</span> Карточки</button>
+              <button class="results-view-button" id="resultsViewMap" type="button" aria-pressed="false" aria-controls="relationshipMap"><span aria-hidden="true">◎</span> Карта связей</button>
+            </div>
+          </div>
+          <div class="online-results-grid" id="onlineResultsGrid" aria-live="polite"></div>
+          <section class="relationship-map" id="relationshipMap" hidden aria-labelledby="relationshipMapHeading">
+            <div class="relationship-map-header">
+              <div class="relationship-map-title">
+                <p class="relationship-map-eyebrow"><span></span> КАРТА МУЗЫКАЛЬНЫХ СВЯЗЕЙ</p>
+                <h3 id="relationshipMapHeading">Соседи выбранного трека</h3>
+                <p id="relationshipMapDescription">Выбери узел, чтобы посмотреть трек и источник связи.</p>
+              </div>
+              <div class="relationship-map-legend" id="relationshipMapLegend" aria-label="Легенда источников"></div>
+            </div>
+            <div class="relationship-map-controls">
+              <p class="relationship-map-drag-hint" id="relationshipMapDragHint"><span aria-hidden="true">⠿</span> Перетаскивай узлы. Крути карту кнопками ↶/↷ или тяни пустое место мышью; на телефоне — горизонтальный свайп. Стрелки двигают узел, Shift + стрелка — крупный шаг.</p>
+              <div class="relationship-map-control-actions">
+                <span class="relationship-map-status" id="relationshipMapInteractionStatus" role="status" aria-live="polite">Узлы можно перемещать.</span>
+                <button class="relationship-map-reset" id="relationshipMapReset" type="button"><span aria-hidden="true">↺</span> Вернуть раскладку</button>
+              </div>
+            </div>
+            <div class="relationship-map-field" id="relationshipMapField" role="group" aria-label="Интерактивная карта треков">
+              <div class="relationship-map-orbit" aria-hidden="true"></div>
+              <div class="relationship-map-rotate-controls" role="group" aria-label="Повернуть карту">
+                <button class="relationship-map-rotate" id="relationshipMapRotateLeft" type="button" aria-label="Повернуть карту против часовой стрелки на 15 градусов" title="Повернуть влево на 15°" aria-controls="relationshipMapField">↶ <span>15°</span></button>
+                <button class="relationship-map-rotate" id="relationshipMapRotateRight" type="button" aria-label="Повернуть карту по часовой стрелке на 15 градусов" title="Повернуть вправо на 15°" aria-controls="relationshipMapField">↷ <span>15°</span></button>
+              </div>
+              <svg class="relationship-map-edges" id="relationshipMapEdges" viewBox="0 0 1000 600" preserveAspectRatio="none" aria-hidden="true"></svg>
+              <div class="relationship-map-center" id="relationshipMapCenter"></div>
+              <div class="relationship-map-nodes" id="relationshipMapNodes" role="group" aria-label="Рекомендованные треки"></div>
+            </div>
+            <div class="relationship-map-footer">
+              <div class="relationship-map-detail" id="relationshipMapDetail" aria-live="polite"></div>
+              <p class="relationship-map-footnote" id="relationshipMapFootnote"></p>
+            </div>
+          </section>
+          <p class="online-results-note" id="onlineResultsNote"><span>ⓘ</span> Сходство основано на музыкальных связях и совместном прослушивании в ListenBrainz, а не на анализе аудиофайла. Ищи или открывай треки на выбранной платформе.</p>
+        </section>
+      </section>
+
+      <section class="workbench" id="audioWorkbench" aria-label="Поиск похожего трека по аудиофайлу" hidden>
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line"></span> ТВОЯ СЕССИЯ</p>
+            <h2>С чего начнём?</h2>
+          </div>
+          <div class="session-label"><span class="session-dot"></span><span id="sessionStatus">ГОТОВ К ЗВУКУ</span></div>
+        </div>
+
+        <div class="upload-grid">
+          <section class="upload-card reference-card" aria-labelledby="referenceHeading">
+            <div class="card-heading">
+              <span class="step-number">01</span>
+              <div><h3 id="referenceHeading">Опорный трек</h3><p>Композиция, на которую ищем похожую</p></div>
+            </div>
+            <input id="referenceInput" class="visually-hidden" type="file" accept="audio/*,.flac,.aiff">
+            <div class="dropzone" id="referenceDrop" role="button" tabindex="0" aria-label="Добавить опорный аудиотрек">
+              <div class="upload-glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 15V3m0 0L7.5 7.5M12 3l4.5 4.5"/><path d="M4 14.5v4A1.5 1.5 0 0 0 5.5 20h13a1.5 1.5 0 0 0 1.5-1.5v-4"/></svg></div>
+              <strong id="referenceDropTitle">Перетащи трек сюда</strong>
+              <span id="referenceDropHint">или выбери файл на устройстве</span>
+              <button class="text-button" id="referenceBrowse" type="button">Выбрать файл <span aria-hidden="true">↗</span></button>
+            </div>
+            <div class="file-summary" id="referenceSummary" hidden></div>
+            <p class="card-footnote">MP3 · WAV · M4A · OGG и другие форматы, которые открывает браузер</p>
+          </section>
+
+          <section class="upload-card library-card" aria-labelledby="libraryHeading">
+            <div class="card-heading">
+              <span class="step-number">02</span>
+              <div><h3 id="libraryHeading">Твоя музыкальная папка</h3><p>Из этих треков выберем похожие</p></div>
+              <span class="track-count" id="libraryCount">0 треков</span>
+            </div>
+            <input id="libraryInput" class="visually-hidden" type="file" accept="audio/*,.flac,.aiff" multiple>
+            <div class="dropzone library-dropzone" id="libraryDrop" role="button" tabindex="0" aria-label="Добавить аудиофайлы в библиотеку">
+              <div class="upload-glyph folder-glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M3.5 7.5A1.5 1.5 0 0 1 5 6h4l2 2h8A1.5 1.5 0 0 1 20.5 9.5v8A1.5 1.5 0 0 1 19 19H5a1.5 1.5 0 0 1-1.5-1.5v-10Z"/><path d="M8 13h8m-4-4v8"/></svg></div>
+              <strong>Добавь треки для сравнения</strong>
+              <span>Можно выбрать сразу несколько файлов</span>
+              <button class="text-button" id="libraryBrowse" type="button">Добавить файлы <span aria-hidden="true">↗</span></button>
+            </div>
+            <div class="library-list" id="libraryList" aria-live="polite"></div>
+            <p class="card-footnote">Для старта хватит нескольких треков. Больше файлов — больше вариантов.</p>
+          </section>
+        </div>
+
+        <section class="tuning-panel" aria-labelledby="tuningHeading">
+          <div class="tuning-intro">
+            <span class="tuning-icon" aria-hidden="true">◉</span>
+            <div><h3 id="tuningHeading">Что для тебя важнее?</h3><p>Настрой характер сходства. Все параметры можно менять и после поиска.</p></div>
+          </div>
+          <div class="weight-grid">
+            <label class="weight-control" for="weightVibe"><span class="weight-label"><span class="weight-marker marker-vibe"></span>Энергия</span><output id="weightVibeValue" for="weightVibe">35%</output><input id="weightVibe" type="range" min="0" max="100" value="35"></label>
+            <label class="weight-control" for="weightRhythm"><span class="weight-label"><span class="weight-marker marker-rhythm"></span>Ритм</span><output id="weightRhythmValue" for="weightRhythm">30%</output><input id="weightRhythm" type="range" min="0" max="100" value="30"></label>
+            <label class="weight-control" for="weightTimbre"><span class="weight-label"><span class="weight-marker marker-timbre"></span>Тембр</span><output id="weightTimbreValue" for="weightTimbre">25%</output><input id="weightTimbre" type="range" min="0" max="100" value="25"></label>
+            <label class="weight-control" for="weightHarmony"><span class="weight-label"><span class="weight-marker marker-harmony"></span>Гармония</span><output id="weightHarmonyValue" for="weightHarmony">10%</output><input id="weightHarmony" type="range" min="0" max="100" value="10"></label>
+          </div>
+        </section>
+
+        <div class="action-row">
+          <div class="action-copy"><span class="action-spark">✦</span><span id="actionHint">Добавь опорный трек и хотя бы один трек для сравнения.</span></div>
+          <button class="primary-button" id="searchButton" type="button" disabled><span class="button-label">Найти похожие</span><span class="button-arrow" aria-hidden="true">↗</span></button>
+        </div>
+
+        <div class="progress-panel" id="progressPanel" hidden aria-live="polite">
+          <div class="progress-top"><span id="progressLabel">Готовим анализ…</span><span id="progressPercent">0%</span></div>
+          <div class="progress-track"><span id="progressBar"></span></div>
+          <p>Обработка идёт в браузере. Большая коллекция может занять немного времени.</p>
+        </div>
+        <div class="notice" id="notice" role="status" hidden></div>
+        <div class="error-box" id="errorBox" role="alert" hidden></div>
+
+        <section class="results-section" id="resultsSection" hidden aria-labelledby="resultsHeading">
+          <div class="results-heading">
+            <div><p class="eyebrow"><span class="eyebrow-line"></span> ЗВУКОВОЙ ПОИСК</p><h2 id="resultsHeading">Близкие по звучанию</h2></div>
+            <div class="results-meta"><span id="resultsCount">0 совпадений</span><span class="results-divider"></span><span id="resultsTarget">Опорный трек</span></div>
+          </div>
+          <div class="results-list" id="resultsList"></div>
+          <p class="results-footnote"><span>ⓘ</span> Процент показывает относительное акустическое сходство внутри выбранной коллекции, а не оценку качества трека.</p>
+        </section>
+      </section>
+
+      <section class="how-section">
+        <div class="how-title"><p class="eyebrow"><span class="eyebrow-line"></span> КАК ЭТО РАБОТАЕТ</p><h2>Ищем связь,<br><em>а не просто теги.</em></h2></div>
+        <div class="how-steps">
+            <article><span class="how-index">01</span><h3>Находим запись</h3><p>Сверяем результаты Apple Music и Deezer с независимым каталогом MusicBrainz, чтобы не зависеть от одной площадки и отсеивать случайные совпадения.</p></article>
+          <article><span class="how-index">02</span><h3>Подбираем соседей</h3><p>Ищем треки, которые часто оказываются рядом в музыкальных прослушиваниях ListenBrainz.</p></article>
+          <article><span class="how-index">03</span><h3>Открываем на платформе</h3><p>В один клик открой выбранный трек на Apple Music, Spotify, YouTube Music, Яндекс Музыке, Deezer, SoundCloud или в MusicBrainz.</p></article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer"><a class="footer-brand" href="#top">сонар<span>.</span></a><span>Музыкальное сходство начинается с одного трека.</span><span class="footer-local">Открытые каталоги · аудиофайлы обрабатываются локально</span></footer>
+  </div>
+  <script src="app.js?v=vibe-result-filters-v4"></script>
+</body>
+</html>

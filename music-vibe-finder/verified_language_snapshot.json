@@ -1,0 +1,627 @@
+{
+  "source": "MusicBrainz work and recording metadata; Deezer public playlists",
+  "verified_as_of": "2026-11-20",
+  "tracks": [
+    {
+      "mbid": "",
+      "deezer_id": "566412912",
+      "deezer_artist_id": "52464552",
+      "title": "Пластинки",
+      "artist": "Дурной Вкус",
+      "release": "Пластинки",
+      "release_mbid": "",
+      "artwork_url": "https://cdn-images.dzcdn.net/images/cover/c9a51e5b9e89998e38f2e8b678e3a66d/250x250-000000-80-0-0.jpg",
+      "provider_url": "https://www.deezer.com/track/566412912",
+      "duration_ms": 184000,
+      "isrc": "FR96X1857567",
+      "first_release_date": "2018-10-05",
+      "sources": [
+        "Deezer"
+      ],
+      "vibe_genre": "Alternative",
+      "vibe_genres": [
+        "Alternative"
+      ],
+      "lyric_language": "rus",
+      "language_source": "MusicBrainz work",
+      "language_recording_mbid": "086c1676-7355-44e5-8192-443924ade319",
+      "language_work_mbid": "9574ddcf-e07c-4650-8cf5-9467ddc67d87",
+      "verified_as_of": "2026-11-20",
+      "snapshot_genre": "Alternative"
+    },
+    {
+      "mbid": "",
+      "deezer_id": "1085399802",
+      "deezer_artist_id": "52464552",
+      "title": "Мяу",
+      "artist": "Дурной Вкус",
+      "release": "светомузыка",
+      "release_mbid": "",
+      "artwork_url": "https://cdn-images.dzcdn.net/images/cover/1202399f8bb36ce67e0b0791274ec486/250x250-000000-80-0-0.jpg",
+      "provider_url": "https://www.deezer.com/track/1085399802",
+      "duration_ms": 193000,
+      "isrc": "RUA1D2048303",
+      "first_release_date": "2020-09-18",
+      "sources": [
+        "Deezer"
+      ],
+      "vibe_genre": "Alternative",
+      "vibe_genres": [
+        "Alternative"
+      ],
+      "lyric_language": "rus",
+      "language_source": "MusicBrainz work",
+      "language_recording_mbid": "98e995ef-f4f8-4390-bcca-280f48c00ddb",
+      "language_work_mbid": "61f70c6f-79aa-412a-a833-f50caa43f3f2",
+      "verified_as_of": "2026-11-20",
+      "snapshot_genre": "Alternative"
+    },
+    {
+      "mbid": "",
+      "deezer_id": "1085399812",
+      "deezer_artist_id": "52464552",
+      "title": "Думаешь ты",
+      "artist": "Дурной Вкус",
+      "release": "светомузыка",
+      "release_mbid": "",
+      "artwork_url": "https://cdn-images.dzcdn.net/images/cover/1202399f8bb36ce67e0b0791274ec486/250x250-000000-80-0-0.jpg",
+      "provider_url": "https://www.deezer.com/track/1085399812",
+      "duration_ms": 176000,
+      "isrc": "RUA1D2048304",
+      "first_release_date": "2020-09-18",
+      "sources": [
+        "Deezer"
+      ],
+      "vibe_genre": "Alternative",
+      "vibe_genres": [
+        "Alternative"
+      ],
+      "lyric_language": "rus",
+      "language_source": "MusicBrainz work",
+      "language_recording_mbid": "4dada8b7-4f79-4873-9ecc-7b7c7598e957",
+      "language_work_mbid": "c4f9facc-68a7-4b00-a116-5fca886116ee",
+      "verified_as_of": "2026-11-20",
+      "snapshot_genre": "Alternative"
+    },
+    {
+      "mbid": "",
+      "deezer_id": "1085399822",
+      "deezer_artist_id": "52464552",
+      "title": "With You",
+      "artist": "Дурной Вкус",
+      "release": "светомузыка",
+      "release_mbid": "",
+      "artwork_url": "https://cdn-images.dzcdn.net/images/cover/1202399f8bb36ce67e0b0791274ec486/250x250-000000-80-0-0.jpg",
+      "provider_url": "https://www.deezer.com/track/1085399822",
+      "duration_ms": 133000,
+      "isrc": "RUA1D2048305",
+      "first_release_date": "2020-09-18",
+      "sources": [
+        "Deezer"
+      ],
+      "vibe_genre": "Alternative",
+      "vibe_genres": [
+        "Alternative"
+      ],
+      "lyric_language": "rus",
+      "language_source": "MusicBrainz work",
+      "language_recording_mbid": "8a385c8f-f052-4b71-81b5-9aa6474c52aa",
+      "language_work_mbid": "82b7102b-d735-4a6f-9a31-3081d7bc3005",
+      "verified_as_of": "2026-11-20",
+      "snapshot_genre": "Alternative"
+    },
+    {
+      "mbid": "",
+      "deezer_id": "1085399832",
+      "deezer_artist_id": "52464552",
+      "title": "Висели вместе",
+      "artist": "Дурной Вкус",
+      "release": "светомузыка",
+      "release_mbid": "",
+      "artwork_url": "https://cdn-images.dzcdn.net/images/cover/1202399f8bb36ce67e0b0791274ec486/250x250-000000-80-0-0.jpg",
+      "provider_url": "https://www.deezer.com/track/1085399832",
+      "duration_ms": 242000,
+      "isrc": "RUA1D2048306",
+      "first_release_date": "2020-09-18",
+      "sources": [
+        "Deezer"
+      ],
+      "vibe_genre": "Alternative",
+      "vibe_genres": [
+        "Alternative"
+      ],
+      "lyric_language": "rus",
+      "language_source": "MusicBrainz work",
+      "language_recording_mbid": "d9f6184d-bdcd-4572-af53-16493d5b44ef",
+      "language_work_mbid": "755698c8-dee1-4701-a758-ffb90b3030ae",
+      "verified_as_of": "2026-11-20",
+      "snapshot_genre": "Alternative"
+    },
+    {
+      "mbid": "",
+      "deezer_id": "1085399842",
+      "deezer_artist_id": "52464552",
+      "title": "Светомузыка",
+      "artist": "Дурной Вкус",
+      "release": "светомузыка",
+      "release_mbid": "",
+      "artwork_url": "https://cdn-images.dzcdn.net/images/cover/1202399f8bb36ce67e0b0791274ec486/250x250-000000-80-0-0.jpg",
+      "provider_url": "https://www.deezer.com/track/1085399842",
+      "duration_ms": 197000,
+      "isrc": "RUA1D2048307",
+      "first_release_date": "2020-09-18",
+      "sources": [
+        "Deezer"
+      ],
+      "vibe_genre": "Alternative",
+      "vibe_genres": [
+        "Alternative"
+      ],
+      "lyric_language": "rus",
+      "language_source": "MusicBrainz work",
+      "language_recording_mbid": "226cf9d0-399d-4886-8d86-aa3b38056a8f",
+      "language_work_mbid": "f8203646-4d6d-4e59-80d6-7e2f18106942",
+      "verified_as_of": "2026-11-20",
+      "snapshot_genre": "Alternative"
+    },
+    {
+      "mbid": "",
+      "deezer_id": "73710605",
+      "deezer_artist_id": "4913467",
+      "title": "Небомореоблака",
+      "artist": "Земфира",
+      "release": "Вендетта",
+      "release_mbid": "",
+      "artwork_url": "https://cdn-images.dzcdn.net/images/cover/ab268ff3c9551eaf8d7d8324b25b91f5/250x250-000000-80-0-0.jpg",
+      "provider_url": "https://www.deezer.com/track/73710605",
+      "duration_ms": 218000,
+      "isrc": "FR6V82122533",
+      "first_release_date": "2005-03-01",
+      "sources": [
+        "Deezer"
+      ],
+      "vibe_genre": "Rock",
+      "vibe_genres": [
+        "Rock"
+      ],
+      "lyric_language": "rus",
+      "language_source": "MusicBrainz work",
+      "language_recording_mbid": "62d28700-7fbd-43dc-afb8-433b3f65765b",
+      "language_work_mbid": "0c2178e1-676f-4fe2-b07a-bc3ac8641bb8",
+      "verified_as_of": "2026-11-20",
+      "snapshot_genre": "Rock"
+    },
+    {
+      "mbid": "",
+      "deezer_id": "73710607",
+      "deezer_artist_id": "4913467",
+      "title": "Итоги",
+      "artist": "Земфира",
+      "release": "Вендетта",
+      "release_mbid": "",
+      "artwork_url": "https://cdn-images.dzcdn.net/images/cover/ab268ff3c9551eaf8d7d8324b25b91f5/250x250-000000-80-0-0.jpg",
+      "provider_url": "https://www.deezer.com/track/73710607",
+      "duration_ms": 198000,
+      "isrc": "FR6V82122535",
+      "first_release_date": "2005-03-01",
+      "sources": [
+        "Deezer"
+      ],
+      "vibe_genre": "Rock",
+      "vibe_genres": [
+        "Rock"
+      ],
+      "lyric_language": "rus",
+      "language_source": "MusicBrainz work",
+      "language_recording_mbid": "b60ec0fc-8f3b-41a8-b25e-f50d07e81e88",
+      "language_work_mbid": "15ca75fd-fc91-425f-86b6-224504b458df",
+      "verified_as_of": "2026-11-20",
+      "snapshot_genre": "Rock"
+    },
+    {
+      "mbid": "",
+      "deezer_id": "73710609",
+      "deezer_artist_id": "4913467",
+      "title": "Самолет",
+      "artist": "Земфира",
+      "release": "Вендетта",
+      "release_mbid": "",
+      "artwork_url": "https://cdn-images.dzcdn.net/images/cover/ab268ff3c9551eaf8d7d8324b25b91f5/250x250-000000-80-0-0.jpg",
+      "provider_url": "https://www.deezer.com/track/73710609",
+      "duration_ms": 147000,
+      "isrc": "FR6V82122537",
+      "first_release_date": "2005-03-01",
+      "sources": [
+        "Deezer"
+      ],
+      "vibe_genre": "Rock",
+      "vibe_genres": [
+        "Rock"
+      ],
+      "lyric_language": "rus",
+      "language_source": "MusicBrainz work",
+      "language_recording_mbid": "1f848461-5e1c-40d0-89f5-b460352e8a65",
+      "language_work_mbid": "4211e497-916f-4713-a156-4fb43f0c317d",
+      "verified_as_of": "2026-11-20",
+      "snapshot_genre": "Rock"
+    },
+    {
+      "mbid": "",
+      "deezer_id": "73710611",
+      "deezer_artist_id": "4913467",
+      "title": "Блюз",
+      "artist": "Земфира",
+      "release": "Вендетта",
+      "release_mbid": "",
+      "artwork_url": "https://cdn-images.dzcdn.net/images/cover/ab268ff3c9551eaf8d7d8324b25b91f5/250x250-000000-80-0-0.jpg",
+      "provider_url": "https://www.deezer.com/track/73710611",
+      "duration_ms": 209000,
+      "isrc": "FR6V82122539",
+      "first_release_date": "2005-03-01",
+      "sources": [
+        "Deezer"
+      ],
+      "vibe_genre": "Rock",
+      "vibe_genres": [
+        "Rock"
+      ],
+      "lyric_language": "rus",
+      "language_source": "MusicBrainz work",
+      "language_recording_mbid": "2689c099-2ff1-4fe0-aada-6bab543e7cc5",
+      "language_work_mbid": "5e17715e-a141-4b1e-80e6-fa56dabd30ae",
+      "verified_as_of": "2026-11-20",
+      "snapshot_genre": "Rock"
+    },
+    {
+      "mbid": "",
+      "deezer_id": "73710613",
+      "deezer_artist_id": "4913467",
+      "title": "Друг",
+      "artist": "Земфира",
+      "release": "Вендетта",
+      "release_mbid": "",
+      "artwork_url": "https://cdn-images.dzcdn.net/images/cover/ab268ff3c9551eaf8d7d8324b25b91f5/250x250-000000-80-0-0.jpg",
+      "provider_url": "https://www.deezer.com/track/73710613",
+      "duration_ms": 202000,
+      "isrc": "FR6V82122541",
+      "first_release_date": "2005-03-01",
+      "sources": [
+        "Deezer"
+      ],
+      "vibe_genre": "Rock",
+      "vibe_genres": [
+        "Rock"
+      ],
+      "lyric_language": "rus",
+      "language_source": "MusicBrainz work",
+      "language_recording_mbid": "87549260-b39d-44da-b777-32aac1376369",
+      "language_work_mbid": "03315f6c-e2b9-46a8-8518-5288339ef6e5",
+      "verified_as_of": "2026-11-20",
+      "snapshot_genre": "Rock"
+    },
+    {
+      "mbid": "",
+      "deezer_id": "73710617",
+      "deezer_artist_id": "4913467",
+      "title": "Красота",
+      "artist": "Земфира",
+      "release": "Вендетта",
+      "release_mbid": "",
+      "artwork_url": "https://cdn-images.dzcdn.net/images/cover/ab268ff3c9551eaf8d7d8324b25b91f5/250x250-000000-80-0-0.jpg",
+      "provider_url": "https://www.deezer.com/track/73710617",
+      "duration_ms": 191000,
+      "isrc": "FR6V82122545",
+      "first_release_date": "2005-03-01",
+      "sources": [
+        "Deezer"
+      ],
+      "vibe_genre": "Rock",
+      "vibe_genres": [
+        "Rock"
+      ],
+      "lyric_language": "rus",
+      "language_source": "MusicBrainz work",
+      "language_recording_mbid": "3bc73706-98fc-43d9-9514-a5dbe2e6fe0b",
+      "language_work_mbid": "4a670bac-b267-4fa3-babc-b1bf8db4e6d4",
+      "verified_as_of": "2026-11-20",
+      "snapshot_genre": "Rock"
+    },
+    {
+      "mbid": "",
+      "deezer_id": "1085399852",
+      "deezer_artist_id": "52464552",
+      "title": "Kill Me",
+      "artist": "Дурной Вкус",
+      "release": "светомузыка",
+      "release_mbid": "",
+      "artwork_url": "https://cdn-images.dzcdn.net/images/cover/1202399f8bb36ce67e0b0791274ec486/250x250-000000-80-0-0.jpg",
+      "provider_url": "https://www.deezer.com/track/1085399852",
+      "duration_ms": 212000,
+      "isrc": "RUA1D2048308",
+      "first_release_date": "2020-09-18",
+      "sources": [
+        "Deezer"
+      ],
+      "vibe_genre": "Alternative",
+      "vibe_genres": [
+        "Alternative"
+      ],
+      "lyric_language": "rus",
+      "language_source": "MusicBrainz work",
+      "language_recording_mbid": "0e168f54-d899-4e62-b8ff-05732f2411e5",
+      "language_work_mbid": "abbdcd9f-1fdf-4792-bdb3-faf428e5e9cd",
+      "verified_as_of": "2026-11-20",
+      "snapshot_genre": "Alternative"
+    },
+    {
+      "mbid": "",
+      "deezer_id": "128564319",
+      "deezer_artist_id": "4943392",
+      "title": "Луна Луна",
+      "artist": "София Ротару",
+      "release": "Золотые Песни 1985-95",
+      "release_mbid": "",
+      "artwork_url": "https://cdn-images.dzcdn.net/images/cover/7b86565b88dd6d01e9fca08b162469dd/250x250-000000-80-0-0.jpg",
+      "provider_url": "https://www.deezer.com/track/128564319",
+      "duration_ms": 281000,
+      "isrc": "GBLFP1605831",
+      "first_release_date": "1995",
+      "sources": [
+        "Deezer"
+      ],
+      "vibe_genre": "Pop",
+      "vibe_genres": [
+        "Pop"
+      ],
+      "lyric_language": "rus",
+      "language_source": "MusicBrainz work",
+      "language_recording_mbid": "cc017df6-8ad0-4d19-a9fc-8da9bea0beb1",
+      "language_work_mbid": "c84ebb12-0cef-4fd9-9217-f67706e78456",
+      "verified_as_of": "2026-11-20",
+      "snapshot_genre": "Pop"
+    },
+    {
+      "mbid": "",
+      "deezer_id": "2525863",
+      "deezer_artist_id": "368",
+      "title": "Englishman In New York",
+      "artist": "Sting",
+      "release": "The Very Best Of Sting And The Police",
+      "release_mbid": "",
+      "artwork_url": "https://cdn-images.dzcdn.net/images/cover/316afdaed93c4a18cf730389648d03d6/250x250-000000-80-0-0.jpg",
+      "provider_url": "https://www.deezer.com/track/2525863",
+      "duration_ms": 266000,
+      "isrc": "USAM18700040",
+      "first_release_date": "1987-10-01",
+      "sources": [
+        "Deezer"
+      ],
+      "vibe_genre": "Rock",
+      "vibe_genres": [
+        "Rock"
+      ],
+      "lyric_language": "eng",
+      "language_source": "MusicBrainz work",
+      "language_recording_mbid": "20bb3765-3738-46c1-a56c-711699f5f3d2",
+      "language_work_mbid": "f14b557c-01d3-3efd-9315-bfab100f588f",
+      "verified_as_of": "2026-11-20",
+      "snapshot_genre": "Rock"
+    },
+    {
+      "mbid": "",
+      "deezer_id": "985985942",
+      "deezer_artist_id": "927",
+      "title": "Champagne Supernova",
+      "artist": "Oasis",
+      "release": "Stop The Clocks",
+      "release_mbid": "",
+      "artwork_url": "https://cdn-images.dzcdn.net/images/cover/9fb38b8f280cbbe9ee5fd66621855a8a/250x250-000000-80-0-0.jpg",
+      "provider_url": "https://www.deezer.com/track/985985942",
+      "duration_ms": 449000,
+      "isrc": "GBAAW9500197",
+      "first_release_date": "2010-06-09",
+      "sources": [
+        "Deezer"
+      ],
+      "vibe_genre": "Rock",
+      "vibe_genres": [
+        "Rock"
+      ],
+      "lyric_language": "eng",
+      "language_source": "MusicBrainz work",
+      "language_recording_mbid": "449b04b8-5c4e-4a54-8ba1-75e973207b54",
+      "language_work_mbid": "491c307c-5cfc-30fc-ab49-7cc0233838aa",
+      "verified_as_of": "2026-11-20",
+      "snapshot_genre": "Rock"
+    },
+    {
+      "mbid": "",
+      "deezer_id": "562774682",
+      "deezer_artist_id": "647650",
+      "title": "Chlorine",
+      "artist": "Twenty One Pilots",
+      "release": "Trench",
+      "release_mbid": "",
+      "artwork_url": "https://cdn-images.dzcdn.net/images/cover/765dc8aba0e893fc6d55af08572fc902/250x250-000000-80-0-0.jpg",
+      "provider_url": "https://www.deezer.com/track/562774682",
+      "duration_ms": 324000,
+      "isrc": "USAT21810687",
+      "first_release_date": "2018-10-05",
+      "sources": [
+        "Deezer"
+      ],
+      "vibe_genre": "Rock",
+      "vibe_genres": [
+        "Rock"
+      ],
+      "lyric_language": "eng",
+      "language_source": "MusicBrainz work",
+      "language_recording_mbid": "21625df1-4300-4eb3-bb34-de0c261aba2e",
+      "language_work_mbid": "450a1e70-9c19-434f-ac4f-98972ab5c477",
+      "verified_as_of": "2026-11-20",
+      "snapshot_genre": "Rock"
+    },
+    {
+      "mbid": "",
+      "deezer_id": "973317052",
+      "deezer_artist_id": "75491",
+      "title": "Stupid Love",
+      "artist": "Lady Gaga",
+      "release": "Chromatica",
+      "release_mbid": "",
+      "artwork_url": "https://cdn-images.dzcdn.net/images/cover/81572deeede9e5f691e4b1889b828197/250x250-000000-80-0-0.jpg",
+      "provider_url": "https://www.deezer.com/track/973317052",
+      "duration_ms": 194000,
+      "isrc": "USUM71917357",
+      "first_release_date": "2020-01-22",
+      "sources": [
+        "Deezer"
+      ],
+      "vibe_genre": "Pop",
+      "vibe_genres": [
+        "Pop"
+      ],
+      "lyric_language": "eng",
+      "language_source": "MusicBrainz work",
+      "language_recording_mbid": "1e72e669-7d22-4e5d-b97e-16c2348a4e90",
+      "language_work_mbid": "333d6424-e0c2-4fc1-af43-a9faee7c913d",
+      "verified_as_of": "2026-11-20",
+      "snapshot_genre": "Pop"
+    },
+    {
+      "mbid": "",
+      "deezer_id": "899198132",
+      "deezer_artist_id": "12948083",
+      "title": "Kings & Queens",
+      "artist": "Ava Max",
+      "release": "Kings & Queens",
+      "release_mbid": "",
+      "artwork_url": "https://cdn-images.dzcdn.net/images/cover/996c48926ead8a54c1d90db4e9b109fe/250x250-000000-80-0-0.jpg",
+      "provider_url": "https://www.deezer.com/track/899198132",
+      "duration_ms": 162000,
+      "isrc": "USAT21906943",
+      "first_release_date": "2020-03-12",
+      "sources": [
+        "Deezer"
+      ],
+      "vibe_genre": "Pop",
+      "vibe_genres": [
+        "Pop"
+      ],
+      "lyric_language": "eng",
+      "language_source": "MusicBrainz work",
+      "language_recording_mbid": "90e606bc-6b29-4afe-8393-872e24db7632",
+      "language_work_mbid": "15008ad1-f50d-47eb-b6ea-5a7970056bee",
+      "verified_as_of": "2026-11-20",
+      "snapshot_genre": "Pop"
+    },
+    {
+      "mbid": "",
+      "deezer_id": "66937868",
+      "deezer_artist_id": "4512147",
+      "title": "Stolen Dance",
+      "artist": "Milky Chance",
+      "release": "Sadnecessary",
+      "release_mbid": "",
+      "artwork_url": "https://cdn-images.dzcdn.net/images/cover/2d8b85531734e846d477f5f99f9430e1/250x250-000000-80-0-0.jpg",
+      "provider_url": "https://www.deezer.com/track/66937868",
+      "duration_ms": 313000,
+      "isrc": "DEL211300741",
+      "first_release_date": "2013-05-31",
+      "sources": [
+        "Deezer"
+      ],
+      "vibe_genre": "Alternative",
+      "vibe_genres": [
+        "Alternative"
+      ],
+      "lyric_language": "eng",
+      "language_source": "MusicBrainz work",
+      "language_recording_mbid": "c40dc2f7-e7c3-4451-b991-404b59524bf0",
+      "language_work_mbid": "72839302-8ff4-48a8-95bd-165b9328ba29",
+      "verified_as_of": "2026-11-20",
+      "snapshot_genre": "Alternative"
+    },
+    {
+      "mbid": "",
+      "deezer_id": "627658",
+      "deezer_artist_id": "458",
+      "title": "Spiders",
+      "artist": "System of A Down",
+      "release": "System Of A Down",
+      "release_mbid": "",
+      "artwork_url": "https://cdn-images.dzcdn.net/images/cover/5c67030f53bc45ac415aec0903ae3885/250x250-000000-80-0-0.jpg",
+      "provider_url": "https://www.deezer.com/track/627658",
+      "duration_ms": 215000,
+      "isrc": "USSM19800755",
+      "first_release_date": "",
+      "sources": [
+        "Deezer"
+      ],
+      "vibe_genre": "Alternative",
+      "vibe_genres": [
+        "Alternative"
+      ],
+      "lyric_language": "eng",
+      "language_source": "MusicBrainz work",
+      "language_recording_mbid": "f41af13e-755c-41f9-9ed6-7b5a31b9b395",
+      "language_work_mbid": "895f67a4-751f-3b6d-9b60-9f21d1742e30",
+      "verified_as_of": "2026-11-20",
+      "snapshot_genre": "Alternative"
+    },
+    {
+      "mbid": "",
+      "deezer_id": "33216111",
+      "deezer_artist_id": "8448",
+      "title": "Follow the Sun",
+      "artist": "Xavier Rudd",
+      "release": "Spirit Bird",
+      "release_mbid": "",
+      "artwork_url": "https://cdn-images.dzcdn.net/images/cover/397f07be3c210f18b0a63bd8f1850ffe/250x250-000000-80-0-0.jpg",
+      "provider_url": "https://www.deezer.com/track/33216111",
+      "duration_ms": 255000,
+      "isrc": "USA6G1249406",
+      "first_release_date": "2017-08-04",
+      "sources": [
+        "Deezer"
+      ],
+      "vibe_genre": "Alternative",
+      "vibe_genres": [
+        "Alternative"
+      ],
+      "lyric_language": "eng",
+      "language_source": "MusicBrainz work",
+      "language_recording_mbid": "ec2fe220-c396-4e65-8bbf-e0484e2181ac",
+      "language_work_mbid": "8fbfc4fc-b657-4534-8803-a79d4d099880",
+      "verified_as_of": "2026-11-20",
+      "snapshot_genre": "Alternative"
+    },
+    {
+      "mbid": "",
+      "deezer_id": "5490699",
+      "deezer_artist_id": "14",
+      "title": "On Melancholy Hill",
+      "artist": "Gorillaz",
+      "release": "Plastic Beach",
+      "release_mbid": "",
+      "artwork_url": "https://cdn-images.dzcdn.net/images/cover/4ddf15e6d4fa3cf61fdc8271cdec4815/250x250-000000-80-0-0.jpg",
+      "provider_url": "https://www.deezer.com/track/5490699",
+      "duration_ms": 233000,
+      "isrc": "GBAYE1000010",
+      "first_release_date": "2010",
+      "sources": [
+        "Deezer"
+      ],
+      "vibe_genre": "Alternative",
+      "vibe_genres": [
+        "Alternative"
+      ],
+      "lyric_language": "eng",
+      "language_source": "MusicBrainz work",
+      "language_recording_mbid": "4ced0d69-2b40-457a-86cc-7f32d1edfc46",
+      "language_work_mbid": "dca7fc07-3939-344e-8b58-7a335c00163b",
+      "verified_as_of": "2026-11-20",
+      "snapshot_genre": "Alternative"
+    }
+  ]
+}
