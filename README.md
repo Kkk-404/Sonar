@@ -1,6 +1,7 @@
 <div align="center">
 
-<img src="sonar-cover.png" alt="Виниловая пластинка на тёмно-зелёном фоне" width="100%">
+
+
 
 <br>
 
